@@ -1,0 +1,17 @@
+{
+  "expo": {
+    "name": "TimeStudy Pro",
+    "slug": "timestudy-pro",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.timestudypro.app"
+    },
+    "android": {
+      "package": "com.timestudypro.app"
+    },
+    "platforms": ["ios", "android", "web"]
+  }
+}
